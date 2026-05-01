@@ -23,3 +23,9 @@ def division(a,b):
         return "Division by zero is not valid"
     except TypeError:
         return "Invalid input for division"
+    
+def power(a,b):
+    try:
+        return a**b
+    except TypeError:
+        return "Invalid input for power calculation"
