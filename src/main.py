@@ -1,8 +1,9 @@
 from datetime import datetime
-from utils import add, substract
+from utils import add, substract, multiply
 
 print("Md. Rifat Hossain")
 print(f"Today's Date: {datetime.today().strftime('%Y-%m-%d')}")
 
 print(f"Addition: {add(10,4)}")
 print(f"Substraction: {substract(10,4)}")
+print(f"Mulltiplication: {multiply(10,4)}")
