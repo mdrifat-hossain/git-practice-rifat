@@ -8,3 +8,7 @@ print(f"Addition: {add(10,4)}")
 print(f"Substraction: {substract(10,4)}")
 print(f"Mulltiplication: {multiply(10,4)}")
 print(f"Division: {division(10,4)}")
+
+#error handling check
+print(f"Division: {division(10,0)}")
+print(f"Division: {division('10',2)}")
