@@ -1,11 +1,25 @@
 def add(a,b):
-    return a+b
+    try:
+        return a+b
+    except TypeError:
+        return "Invalid input for addition"
 
 def substract(a,b):
-    return a-b
+    try:
+        return a-b
+    except TypeError:
+        return "Invalid input for subtraction"
 
 def multiply(a,b):
-    return a*b
+    try:
+        return a*b
+    except TypeError:
+        return "Invalid input for multiplication"
 
 def division(a,b):
-    return a/b
+    try: 
+        return a/b
+    except ZeroDivisionError:
+        return "Division by zero is not valid"
+    except TypeError:
+        return "Invalid input for division"
